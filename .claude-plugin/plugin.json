@@ -1,0 +1,8 @@
+{
+  "name": "margarita-templates",
+  "description": "A plugin that provides access to the margarita template engine.",
+  "author": {
+    "name": "Banyango",
+    "email": "kyle@banyango.com"
+  }
+}
